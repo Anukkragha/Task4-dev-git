@@ -17,3 +17,5 @@
 - git push: Upload changes.
 - git pull: Download and integrate changes.
 - git clone: Copy a remote repository.
+
+- git stash: Temporarily saves uncommitted changes.
