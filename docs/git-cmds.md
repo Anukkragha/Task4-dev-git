@@ -1,4 +1,4 @@
-# Git Commands - Version A
+# Git Commands - Version B
 
 ## Repository Commands
 - git init: Initialize a repository.
